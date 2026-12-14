@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import { axiosClient } from "./singIn/signIn";
+import { axiosClient } from "./axiosClient/axiosClient";
 
 export interface IWord {
   id: number;

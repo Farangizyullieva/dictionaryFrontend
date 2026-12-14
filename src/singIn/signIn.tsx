@@ -1,17 +1,14 @@
 
-import { create } from "axios";
 import { useState } from "react";
 import { useNavigate } from "react-router";
+import { axiosClient } from "../axiosClient/axiosClient";
 
-export const axiosClient = create({
-  baseURL: "http://localhost:7777/api/v1",
-  withCredentials: true,
-});
 
 export interface ISignIn {
   username: string;
   password: string;
 }
+
 
 export default function Auth() {
   const navigate = useNavigate();
